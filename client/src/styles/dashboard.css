@@ -1,0 +1,85 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f5f7fa; /* light background */
+}
+
+/* Left side profile */
+.dashboard-left {
+  width: 30%;
+  background: linear-gradient(135deg, #3a7bd5, #00d2ff); /* YatraNext theme gradient */
+  color: #fff;
+  padding: 30px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.dashboard-left h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 10px;
+}
+
+.dashboard-left p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.dashboard-left input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+}
+
+.dashboard-left button {
+  background: #fff;
+  color: #3a7bd5;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.dashboard-left button:hover {
+  background: #e6f0ff;
+}
+
+/* Right side bookings */
+.dashboard-right {
+  flex: 1;
+  padding: 40px;
+  background: #fff;
+}
+
+.dashboard-right h2 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.dashboard-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-right li {
+  background: #f9f9f9;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  font-size: 16px;
+  color: #333;
+  transition: transform 0.2s;
+}
+
+.dashboard-right li:hover {
+  transform: translateY(-2px);
+  background: #eef6ff;
+}

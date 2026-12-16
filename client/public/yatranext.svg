@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none">
+  <defs>
+    <linearGradient id="ynGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="40" height="40" rx="10" fill="url(#ynGrad)" />
+  <path d="M15 34L24 18L33 34L24 29.5L15 34Z" fill="#ffffff" />
+  <text x="54" y="36" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0.5">
+    Yatra<tspan fill="#38bdf8">Next</tspan>
+  </text>
+</svg>

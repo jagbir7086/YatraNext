@@ -1,0 +1,167 @@
+.contact-page {
+  height: 100%;
+  width: 100%;
+  background-color: rgba(67, 67, 58, 0.816);
+}
+.contact-image {
+  height: 60vh;
+  width: 100%;
+}
+.contact-img {
+  height: 100%;
+  width: 100%;
+  border-radius: 20%;
+}
+.contact-img img {
+  border-radius: 0 !important;
+}
+
+.contact-text {
+  position: absolute;
+  top: 30%;
+  right: 30%;
+}
+.contact-text h3 {
+  font-size: 80px;
+  font-family: "1";
+  color: white;
+  padding-bottom: 30px;
+}
+.contact-text h4 {
+  font-size: 20px;
+  font-family: "1";
+  color: white;
+}
+.smallboxes {
+  height: 60vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.smallboxes1 {
+  height: 60%;
+  width: 400px;
+  background-color: black;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgb(9, 155, 218);
+}
+.smallboxes_1 {
+  height: 40%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.smallboxes_1 img {
+  height: 70px;
+  width: 70px;
+  margin-left: 10px;
+}
+.smallboxes_2 {
+  height: 60%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.smallboxes_2 h3 {
+  font-size: 30px;
+  font-family: "1";
+  color: white;
+}
+.smallboxes_2 h4 {
+  font-size: 16px;
+  font-weight: 100;
+  font-family: "1";
+  text-align: center;
+  color: white;
+}
+.officelocation {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.officelocation1 {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+}
+.officelocation1 iframe{
+  height:100%;
+  width: 100%;
+}
+.officelocation2 {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
+
+}
+.officelocation2_1 {
+  height: 30%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.officelocation2_1 h3 {
+  font-size: 25px;
+  font-family: "1";
+}
+.officelocation2_1 h4 {
+  font-size: 20px;
+  font-weight: 100;
+  font-family: "1";
+}
+.officelocation2_2 {
+  height: 40%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.officelocation2_2 label {
+  font-size: 20px;
+  font-family: "1";
+  color: black;
+}
+.officelocation2_2 input {
+  font-size: 25px;
+  font-family: "1";
+  color: blue;
+}
+.officelocation2_3 {
+  height: 30%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.officelocation2_3 button {
+  font-size: 20px;
+  font-family: "1";
+  border: 2px solid rgb(120, 115, 120);
+  box-shadow: 1px 1px 2px 2px black;
+  height: 40px;
+  width: 150px;
+  border-radius: 10px;
+  background-color: black;
+  cursor: pointer;
+  color: white;
+}
+.officelocation2_3 button:hover{
+    background-color: white;
+    color: black;
+}

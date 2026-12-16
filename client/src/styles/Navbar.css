@@ -1,0 +1,156 @@
+/* ===== Navbar Styles ===== */
+
+.navbar-container {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 20px;
+    background-color: black;
+}
+
+.navbar-logo {
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.navbar-logo img {
+    height: 60px;
+    width: 400px;
+}
+
+ul.navbar-menu {
+    height: 100%;
+    width: 70%;
+    display: flex;
+    align-items: center;    
+    justify-content: space-evenly;
+}
+
+.navbar-link {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    transition: opacity 0.3s;
+}
+
+.navbar-link i {
+    margin-left: 3px;
+    vertical-align: middle;
+    font-size: 18px;
+}
+
+.navbar-link:hover {
+    opacity: 0.8;
+    color: rgb(17, 69, 238);
+}
+
+/* Mega Menu Box Styling */
+.mega-dropdown {
+    position: relative;   /* 👈 Added so box stays under Destinations */
+}
+
+.mega-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    background-color: white;   /* 👈 White background */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+    border-radius: 12px;
+    padding: 25px;
+    z-index: 1000;
+    border: 1px solid #eee;
+}
+
+.mega-menu-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.mega-dropdown:hover .mega-menu {
+    display: block;
+}
+.mega-column h3 {
+    font-size: 16px;
+    color: #0056b3;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 5px;
+}
+
+.mega-column a {
+    display: block;
+    color: #555;
+    padding: 8px 0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.mega-column a:hover {
+    color: #ec1236;
+    padding-left: 5px;
+}
+
+.trending a {
+    font-weight: 600;
+}
+.dropdown {
+    position: relative;  
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;   /* 👈 White background */
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 1000;
+    border: 1px solid #eee;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 10px 20px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.dropdown-item:hover {
+    background-color: #f0f7ff;
+    color: #f0192b;
+}
+
+.navbar-button {
+    background: white;
+    color: #667eea;
+    padding: 8px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.navbar-button:hover {
+    transform: scale(1.05);
+}
