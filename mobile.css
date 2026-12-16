@@ -1,0 +1,260 @@
+@media only screen and (max-width: 600px) {
+  body {
+    height: 100%;
+    width: 100%;;
+    background-color: black;
+  }
+
+.nav1 h3{
+   font-size: 15px;
+   font-weight: 600; 
+}
+.nav2 h3{
+   font-size: 15px;
+   font-weight: 600; 
+}
+.clock{
+   font-size: 15px;
+   font-weight: 600; 
+}
+.header1 h1{
+    font-size: 80px;
+    font-weight: 600; 
+    margin-bottom: 350px;
+    padding-left: 10px;
+}
+.header2 h1{
+    font-size: 80px;
+    font-weight: 600;
+    margin-top: 25px; 
+}
+.section1{
+    margin-bottom: 400px;
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    padding-left: 10px;
+}
+.section1 h3{
+    font-size: 10px;
+    font-weight: 600; 
+    padding-left: 10px; 
+}
+.footer1{
+    margin-bottom: 400px;
+    position: absolute;
+    top: 80%;
+    left: 0%;
+    padding-left: 10px;
+}
+.footer1 h3{
+    font-size: 15px;
+    font-weight: 600; 
+    padding-left: 10px; 
+}
+.page{
+    height: 90vh;
+    width: 50vw;
+    position: fixed;
+    top: 15%;
+    right: 0%;
+    cursor: pointer;
+}
+.page1{
+    height: 13vh;
+    width: 100vw;  
+}
+.pic1{
+    height: 75%;
+    width: 100%;
+}
+.page1:hover .pic1 video{
+    display: none !important;
+}
+.page3:hover .pic3 #video22{
+    display: none !important;
+}
+.page4:hover .pic4 #image44{
+    display: none !important;
+}
+.page5:hover .pic5 video{
+    display: none !important;
+}
+.page6:hover .pic6 img{
+    display: none !important;
+}
+.text1{
+    height: 25%;
+    width: 100%;
+}
+
+.text1 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text1 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line1{
+    display: none;
+}
+.page2{
+    height: 13vh;
+    width: 100vw; 
+}
+.pic2{
+    height: 75%;
+    width: 100%;
+}
+.text2{
+    height: 25%;
+    width: 100%;
+}
+.text2 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text2 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line2{
+    display: none;
+}
+.page3{
+    height: 13vh;
+    width: 100vw;
+}
+.pic3{
+    height: 75%;
+    width: 100%;
+}
+.text3{
+    height: 25%;
+    width: 100%;
+}
+.text3 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text3 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line3{
+    display: none;
+}
+.page4{
+    height: 13vh;
+    width: 100vw;
+}
+.pic4{
+    height: 75%;
+    width: 100%;
+}
+.text4{
+    height: 25%;
+    width: 100%;
+}
+.text4 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text4 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line4{
+    display: none;
+}
+.page5{
+    height: 13vh;
+    width: 100vw;
+}
+.pic5{
+    height: 75%;
+    width: 100%;
+}
+.text5{
+    height: 25%;
+    width: 100%;
+}
+.text5 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text5 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line5{
+    display: none;
+}
+.page6{
+    height: 22vh;
+    width: 100vw;
+}
+
+.pic6{
+    height: 50%;
+    width: 100%;
+}
+.text5{
+    height: 25%;
+    width: 100%;
+}
+.footer2{
+    height: 25%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 25px;
+    padding-top: 20px;
+}
+.footer4{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer4 h3, .footer4 h4{
+    font-size: 5px;
+}
+.footer5{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer5 h3, .footer5 h4{
+    font-size: 5px;
+}
+.footer6{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer6 h3, .footer6 h4{
+    font-size: 5px;
+}
+.text6 h1{
+    font-size: 8px;
+    font-weight: 900; 
+}
+.text6 h2{
+    font-size: 8px; 
+    font-weight: 100; 
+}
+.line6{
+    display: none;
+}
+}
